@@ -10,10 +10,10 @@ Simple e-commerce testing app with React, Express, and Midtrans Snap Sandbox.
 npm install
 ```
 
-2. Copy environment variables:
+2. Copy environment variables. Use `.env.local.example` for local development, then replace the dummy keys with your own Midtrans Sandbox keys:
 
 ```bash
-cp .env.example .env
+cp .env.local.example .env
 ```
 
 3. Fill `MIDTRANS_SERVER_KEY`, `MIDTRANS_CLIENT_KEY`, and `VITE_MIDTRANS_CLIENT_KEY` from Midtrans Sandbox.
